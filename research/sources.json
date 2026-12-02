@@ -1,0 +1,42 @@
+{
+  "checkedAt": "2026-12-02",
+  "google": {
+    "index": 8,
+    "cid": "16447221648450797008",
+    "name": "鮨まつした｜恵比寿 広尾 Omakase Sushi",
+    "address": "〒150-0013 東京都渋谷区恵比寿１丁目２９−１６",
+    "phone": "03-6450-4622",
+    "hours": "18:00〜23:00（L.O.22:00）",
+    "closed": "水曜日"
+  },
+  "sources": [
+    "https://www.google.com/maps?cid=16447221648450797008",
+    "https://www.tablecheck.com/en/sushi-matsushita",
+    "https://restaurant.ikyu.com/122137",
+    "https://tabelog.com/tokyo/A1303/A130302/13244783/",
+    "https://hitosara.com/0032032946/",
+    "https://www.instagram.com/sushi_matsushita/"
+  ],
+  "photoSource": {
+    "folder": "19DeCBJZ-JtfBFumQUUFU9For2PSekC4e",
+    "hero": {
+      "driveId": "15HI_v4_0vvTvL4Dly7vWn2YvJe5Wjdlv",
+      "title": "IMG_6634.PNG",
+      "width": 1179,
+      "height": 1365
+    },
+    "detail": {
+      "driveId": "1-EUK-8zl3-ltiMXHOORQwd1sieYUIaga",
+      "title": "572764D9-EF7A-46F9-8F63-EB81E3071828.jpeg",
+      "width": 1108,
+      "height": 1477
+    }
+  },
+  "omissions": [
+    "TableCheckの平均予算17,500円をコース料金と混同しない。",
+    "子どもの同伴可とは断定せず、予約媒体の電話相談条件を掲載。",
+    "カードブランドやサービス料は今回の案内では列挙しない。"
+  ],
+  "sourcePriority": "Google Maps current public name and basic fields; official and booking pages for details",
+  "instagramDirectProfileVerified": true
+}
